@@ -1,4 +1,14 @@
-Follow these steps to upgrade your CoinGate plugin from version 1.* to the latest 2.* release:
+⚠️ Important:
+If you are upgrading the CoinGate plugin from version 1.* to 2.*, whether together with or separately from a WHMCS system upgrade, it is critical to follow the instructions below.
+
+Failure to do so may result in the following error after the upgrade:
+
+```
+Auth Token is not valid
+```
+
+This error indicates that the plugin has not been properly updated, and may lead to incorrect functionality or failed payment processing.
+To avoid such issues, please carefully follow the steps below.
 
 ### 1. Connect to Your WHMCS Server
 
